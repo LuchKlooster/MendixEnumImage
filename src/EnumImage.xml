@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="conventsystems.enumimage.EnumImage" pluginWidget="true" needsEntityContext="false" offlineCapable="false"
+        supportedPlatform="Web"
+        xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>Enum Image</name>
+    <description>Displays the image (ImageBase64) of an enum value from the Enumeration Reflection module (ConventCommons)</description>
+    <studioProCategory>Images, videos &amp; files</studioProCategory>
+<properties>
+
+        <propertyGroup caption="Enum">
+            <property key="enumName" type="expression" required="true">
+                <caption>Enum name</caption>
+                <description>Fully qualified enum entity name, e.g. MyModule.MyEntity/MyEnumAttribute</description>
+                <returnType type="String" />
+            </property>
+            <property key="nameOrCaption" type="expression" required="true">
+                <caption>Name or Caption</caption>
+                <description>The enum value key (Name) or caption to match</description>
+                <returnType type="String" />
+            </property>
+        </propertyGroup>
+
+        <propertyGroup caption="Image">
+            <property key="imageWidth" type="string" required="false" defaultValue="">
+                <caption>Width</caption>
+                <description>CSS width of the image, e.g. 32px or 2rem. Leave empty for auto.</description>
+            </property>
+            <property key="imageHeight" type="string" required="false" defaultValue="">
+                <caption>Height</caption>
+                <description>CSS height of the image, e.g. 32px or 2rem. Leave empty for auto.</description>
+            </property>
+            <property key="imageAlt" type="expression" required="false">
+                <caption>Alt text</caption>
+                <description>Accessible alt text for the image</description>
+                <returnType type="String" />
+            </property>
+        </propertyGroup>
+
+    </properties>
+</widget>

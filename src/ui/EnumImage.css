@@ -1,0 +1,16 @@
+.enum-image-widget {
+    display: inline-block;
+}
+
+.enum-image-widget .enum-image-img {
+    display: block;
+}
+
+.enum-image-widget.enum-image-empty {
+    /* placeholder space – collapsed when no image is found */
+}
+
+.enum-image-widget.enum-image-error {
+    color: #c0392b;
+    font-size: 14px;
+}
